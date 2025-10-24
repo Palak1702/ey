@@ -1,0 +1,27 @@
+{
+  "Tesla Model 3": {
+    "file": "/models/tesla_model3.glb",
+    "sketchfab": "",
+    "health": 92
+  },
+  "BMW i8": {
+    "file": "/models/bmw_i8.glb",
+    "sketchfab": "",
+    "health": 78
+  },
+  "Toyota Corolla": {
+    "file": "/models/corolla.glb",
+    "sketchfab": "",
+    "health": 88
+  },
+  "Hyundai Ioniq 5": {
+    "file": "/models/ioniq5.glb",
+    "sketchfab": "",
+    "health": 81
+  },
+  "Honda Civic": {
+    "file": "/models/civic.glb",
+    "sketchfab": "",
+    "health": 90
+  }
+}
